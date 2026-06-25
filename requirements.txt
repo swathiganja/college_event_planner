@@ -1,0 +1,11 @@
+google-generativeai
+streamlit
+faiss-cpu
+python-dotenv
+openai
+sentence-transformers
+numpy
+pandas
+pillow
+pyaml
+PyPDF2
